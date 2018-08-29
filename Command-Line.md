@@ -1,37 +1,57 @@
 There are several command line args that you can use.
 
-configpath
+# configpath
+
 Sets the path of the application config files.
+
 Has aliases of path and config can accept an argument of whole path.
 
-Subcommands:
+## Subcommands:
 
-folder
+### folder
+
 Sets the directory name of the path.
+
 Has alias of path.
 
-filename
+### filename
+
 Sets the name of the config files.
+
 Has aliases of name and file.
 
-Examples:
+## Examples:
+
 "Cam Program.exe" configpath C:\CamViewer\config.config
+
 "Cam Program.exe" path C:\CamViewer\config.config
+
 "Cam Program.exe" config C:\CamViewer\config.config
+
 "Cam Program.exe" configpath -folder C:\CamViewer
+
 "Cam Program.exe" configpath -path C:\CamViewer
+
 "Cam Program.exe" configpath -filename config.config
+
 "Cam Program.exe" configpath -file config.config
+
 "Cam Program.exe" configpath -name config.config
+
 "Cam Program.exe" configpath -folder C:\CamViewer -name config.config
 
-end of configpath
+# loadv1
 
-loadv1
 loads the latest version 1 form.
 
-loadv2
+
+
+# loadv2
+
 Loads the latest version 2 form, this is the same as the default form.
 
-crash
+
+
+# crash
+
 Causes and unhandled exception with several inner exceptions.
