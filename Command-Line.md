@@ -1,4 +1,4 @@
-There are several command line args that you can use.
+There are several command line args that you can use. You can't run multiple commands at once.
 
 # configpath
 
@@ -44,14 +44,22 @@ Has aliases of name and file.
 
 loads the latest version 1 form.
 
+## Examples:
 
+"Cam Program.exe" loadv1
 
 # loadv2
 
 Loads the latest version 2 form, this is the same as the default form.
 
+## Examples:
 
+"Cam Program.exe" loadv2
 
 # crash
 
 Causes and unhandled exception with several inner exceptions.
+
+## Examples:
+
+"Cam Program.exe" crash
